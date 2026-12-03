@@ -81,6 +81,7 @@ Thumbs.db
 
 # Large PDF files (except those in docs/)
 *.pdf
+!docs/Project_Transformer_Summary.pdf
 
 # Zip archives
 *.zip
