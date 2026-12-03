@@ -1,13 +1,18 @@
 # Time Series Prediction with Transformers
 
 **Friedrich Zeddies**
-DST&ML Final Project - WS2024/25
+Dynamic Systems Theory & Machine Learning
+_Final Project - WS2024/25_
 
 ---
 
 ## Overview
 
 This project implements a **Transformer-based architecture for Time Series Prediction** of chaotic dynamical systems, specifically the **Lorenz-63** and **Lorenz-96** systems. The implementation is based on the architecture described in Wu et al. (2020) "Deep Transformer Models for Time Series Forecasting: The Influenza Prevalence Case" and adapts it for reconstruction tasks.
+
+<p align="center">
+  <img src="assets/lorenz63_attractor.gif" alt="Lorenz63" width="500">
+</p>
 
 ## Features
 
@@ -220,16 +225,16 @@ The transformer model consists of:
 
 ### Key Parameters
 
-| Parameter | Description | Default Value |
-|-----------|-------------|---------------|
-| `input_size` | Number of input features | 3 (for Lorenz-63) |
-| `dec_seq_len` | Decoder input sequence length | 20 |
-| `dim_val` | Model dimension (d_model) | 512 |
-| `n_encoder_layers` | Number of encoder layers | 4 |
-| `n_decoder_layers` | Number of decoder layers | 4 |
-| `n_heads` | Number of attention heads | 8 |
-| `dropout_encoder` | Encoder dropout rate | 0.2 |
-| `dropout_decoder` | Decoder dropout rate | 0.2 |
+| Parameter          | Description                   | Default Value     |
+| ------------------ | ----------------------------- | ----------------- |
+| `input_size`       | Number of input features      | 3 (for Lorenz-63) |
+| `dec_seq_len`      | Decoder input sequence length | 20                |
+| `dim_val`          | Model dimension (d_model)     | 512               |
+| `n_encoder_layers` | Number of encoder layers      | 4                 |
+| `n_decoder_layers` | Number of decoder layers      | 4                 |
+| `n_heads`          | Number of attention heads     | 8                 |
+| `dropout_encoder`  | Encoder dropout rate          | 0.2               |
+| `dropout_decoder`  | Decoder dropout rate          | 0.2               |
 
 ## Training
 
